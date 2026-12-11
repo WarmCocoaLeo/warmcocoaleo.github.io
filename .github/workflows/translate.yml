@@ -1,0 +1,22 @@
+name: translate
+on:
+  push:
+    paths: [content.txt]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install deep-translator==1.11.4
+      - run: python translate.py
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add translations.json
+          git diff --cached --quiet || { git commit -m "update translations" && git pull --rebase && git push && gh api -X POST repos/$GITHUB_REPOSITORY/pages/builds; }
+        env:
+          GH_TOKEN: ${{ github.token }}
