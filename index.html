@@ -1,0 +1,82 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>热可可Leo</title>
+<link rel="icon" href="avatar.webp">
+<link href="https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6f1;--paw:#efe2d8;--card:#fff;--ink:#46302a;--soft:#8c6a62;--line:#5b4039;--hi:#f7dcc4;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#231a18;--paw:#33251f;--card:#312421;--ink:#f8ece4;--soft:#c9aca1;--line:#c9a393;--hi:#5b4039;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#231a18;--paw:#33251f;--card:#312421;--ink:#f8ece4;--soft:#c9aca1;--line:#c9a393;--hi:#5b4039;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg) radial-gradient(var(--paw) 3px,transparent 3px) 0 0/28px 28px;color:var(--ink);font:16px/1.8 'Noto Sans SC',sans-serif;overflow-wrap:anywhere}
+.wrap{max-width:720px;margin:auto;padding:20px 16px 36px}img{max-width:100%;display:block}
+h1,h2,.key,.go,button,time{font-family:'ZCOOL KuaiLe',sans-serif;font-weight:400}
+header{display:flex;align-items:center;gap:18px;margin-bottom:20px}
+header img{width:42%;max-width:230px;border:8px solid #fff;border-bottom-width:24px;border-radius:6px;transform:rotate(-3deg);box-shadow:0 6px 18px #0003}
+h1{font-size:clamp(2.2rem,10vw,4rem);line-height:1.2;margin:0}header small{display:block;color:var(--soft)}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}@media(min-width:620px){nav{grid-template-columns:repeat(7,1fr)}}
+.key{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:22px 22px 16px 16px;padding:5px 2px;line-height:1.5;box-shadow:0 4px 0 var(--line);transition:transform .12s}
+.key img{width:100%;max-width:70px;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:50%}
+.key[aria-current]{background:var(--hi);transform:translateY(-5px) rotate(-3deg);box-shadow:0 8px 0 var(--line)}
+.panel,#owner>div{position:relative;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:22px 18px;margin-top:32px}
+.panel:before{content:"";position:absolute;top:-12px;left:calc(50% - 50px);width:100px;height:24px;background:#d9b7a4cc;transform:rotate(-2deg)}
+h2{font-size:1.8rem;margin:0 0 8px;line-height:1.4}p{white-space:pre-wrap;margin:.4em 0}
+.go,button{display:inline-block;font-size:1.15rem;background:#5b4039;color:#fff;border:2px solid var(--line);border-radius:99px;padding:6px 22px;margin:8px 8px 4px 0;text-decoration:none;cursor:pointer}
+.go.b{background:#f7dcc4;color:#46302a}
+:focus-visible{outline:3px solid #e0788a;outline-offset:3px}
+.sticker{width:170px;margin:8px auto;border-radius:20px;background:#fff}
+.sheet{border-radius:12px;background:#fff;margin:8px 0}
+ol{list-style:none;padding:0}li{border-left:3px dashed var(--line);padding:0 0 6px 18px;position:relative}li:before{content:"🐾";position:absolute;left:-12px;top:2px;font-size:18px}time{font-size:1.25rem;color:var(--soft)}li{margin:0}
+input,textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:8px 12px;margin:4px 0 10px}
+footer{text-align:center;color:var(--soft);font-size:.9rem;margin-top:32px}
+#lang{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:6px;margin-bottom:12px}#lang button{font-size:.9rem;margin:0;padding:2px 12px;background:var(--card);color:var(--ink)}#lang button[aria-pressed=true]{background:#5b4039;color:#fff}
+</style></head><body><div class="wrap"><div id="lang" role="group" aria-label="Language"><button value="zh">中文</button><button value="ja">日本語</button><button value="en">English</button><button value="ko">한국어</button></div><header><img src="avatar.webp" alt="热可可Leo 的头像"><div><h1 data-k="name"></h1><small>WarmCocoaLeo</small></div></header><nav aria-label="菜单"><a class="key" href="#home"><img src="home.webp" alt="">首页</a><a class="key" href="#profile"><img src="profile.webp" alt="">我的资料</a><a class="key" href="#oc"><img src="oc.webp" alt="">角色设定</a><a class="key" href="#channel"><img src="channel.webp" alt="">频道介绍</a><a class="key" href="#history"><img src="history.webp" alt="">频道历史</a><a class="key" href="#info"><img src="info.webp" alt="">信息</a><a class="key" href="#contact"><img src="contact.webp" alt="">联系我们</a></nav><main>
+<section class="panel" data-v="home"><p data-k="welcome"></p><a class="go b" href="https://bili2233.cn/y079uMU" target="_blank" rel="noopener">欢迎关注B站频道</a><a class="go" href="https://pklm666.mysxl.cn" target="_blank" rel="noopener">PK联盟官网</a></section>
+<section class="panel" data-v="profile"><h2>热可可Leo的个人资料</h2><p data-k="profile"></p></section>
+<section class="panel" data-v="oc"><h2>角色设定</h2><img class="sheet" src="turn.webp" alt="角色三视图：正面、侧面、背面，棕发猫耳，深色牛角扣外套"><p data-k="oc"></p></section>
+<section class="panel" data-v="channel"><h2>频道介绍</h2><p data-k="platforms"></p><p data-k="intro"></p></section>
+<section class="panel" data-v="history"><h2>频道历史</h2><p>（包含有关热可可的视频频道历史） （不包括热可可直播频道）</p><ol id="tl"></ol><img class="sticker" src="ship.webp" alt=""></section>
+<section class="panel" data-v="info"><h2>粉丝数记录</h2><p data-k="fans"></p></section>
+<section class="panel" data-v="contact"><h2>联系我们</h2><p>赶紧联系我们吧。和我们一起，激发无限创造力</p><p data-k="thanks"></p><p data-k="contact"></p><img class="sticker" src="thanks.webp" alt=""></section>
+</main><footer><img class="sticker" src="night.webp" alt="晚安"><p data-k="footer"></p></footer></div><script>
+const U={zh:["首页","我的资料","角色设定","频道介绍","频道历史","信息","联系我们","热可可Leo的个人资料","角色设定","频道介绍","频道历史","粉丝数记录","联系我们","欢迎关注B站频道","PK联盟官网","（包含有关热可可的视频频道历史） （不包括热可可直播频道）","赶紧联系我们吧。和我们一起，激发无限创造力","名字","邮箱","留言","提交"],
+ja:["ホーム","プロフィール","キャラ設定","チャンネル","歴史","記録","お問い合わせ","熱可可Leoのプロフィール","キャラクター設定","チャンネル紹介","チャンネルの歴史","フォロワー記録","お問い合わせ","Bilibiliをフォロー","PK联盟公式サイト","（熱可可の動画チャンネルの歴史。ライブ配信チャンネルは含みません）","気軽にご連絡ください。一緒に無限の創造力を！","名前","メール","メッセージ","送信"],
+en:["Home","Profile","My OC","Channel","History","Stats","Contact","About WarmCocoaLeo","Character sheet","About the channel","Channel history","Follower milestones","Contact us","Follow on Bilibili","PK Alliance site","(History of the video channels; livestream channels not included)","Get in touch and spark endless creativity with us","Name","Email","Message","Send"],
+ko:["홈","프로필","캐릭터","채널","연혁","기록","문의","핫코코아 Leo 프로필","캐릭터 설정","채널 소개","채널 연혁","팔로워 기록","문의하기","Bilibili 팔로우","PK联盟 홈페이지","(영상 채널 연혁이며 라이브 방송 채널은 제외)","언제든 연락해 주세요. 함께 무한한 창의력을!","이름","이메일","메시지","보내기"]};
+const $=i=>document.getElementById(i),el=(t,x)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;return e},Q=s=>[...document.querySelectorAll(s)];
+let lang="zh";try{lang=localStorage.getItem("lang")||({ja:"ja",en:"en",ko:"ko"})[navigator.language.slice(0,2)]||"zh"}catch(e){}
+function render(){
+const c=lang==="zh"?d:{...d,...(d.tr||{})[lang]},u=U[lang];
+document.documentElement.lang=lang==="zh"?"zh-CN":lang;
+Q("[data-k]").forEach(e=>e.textContent=c[e.dataset.k]||d[e.dataset.k]||"");
+Q(".key").forEach((e,i)=>e.lastChild.textContent=u[i]);
+[...Q("main>section[data-v]>h2"),...Q(".go"),Q('[data-v="history"]>p')[0],Q('[data-v="contact"]>p')[0]].forEach((e,i)=>e.textContent=u[7+i]);
+["mn","me","mc"].forEach((n,i)=>{if($(n))$(n).placeholder=u[17+i]});if($("send"))$("send").textContent=u[20];
+Q('[data-k="oc"]')[0].textContent={zh:"姓名：热可可Leo",ja:"Name：クゥクゥ",en:"Name: CocoaLeo",ko:"이름: 쿠쿠"}[lang]+"\n"+(c.oc||"").replace(/^(姓名|名字|Name|名前|이름)[：:].*\n?/,"");
+const tl=$("tl");tl.textContent="";let li;
+for(const s of (c.history||"").split("\n")){if(/^\d{4}\.\d\d\.\d\d$|^(未完待续|つづく|To be continued|계속)$/.test(s.trim())||!li){li=el("li");li.append(el("time",s));tl.append(li)}else li.append(el("p",s))}
+Q("#lang button").forEach(b=>b.setAttribute("aria-pressed",b.value===lang))}
+const show=()=>{let h=location.hash.slice(1);const a=Q("[data-v]");if(!a.some(s=>s.dataset.v===h))h="home";a.forEach(s=>s.hidden=s.dataset.v!==h);Q(".key").forEach(k=>k.hash==="#"+h?k.setAttribute("aria-current","page"):k.removeAttribute("aria-current"))};
+addEventListener("hashchange",show);
+Q("#lang button").forEach(b=>b.onclick=()=>{lang=b.value;try{localStorage.setItem("lang",lang)}catch(e){}render()});
+let d={};
+const parse=t=>{const o={},p=t.replace(/\r/g,"").split(/^\[(\w+)\]$/m);for(let i=1;i<p.length;i+=2)o[p[i]]=p[i+1].replace(/^\n|\n+$/g,"");return o};
+Promise.all([fetch("content.txt",{cache:"no-cache"}).then(r=>r.text()),fetch("translations.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>({}))]).then(([t,tr])=>{d={...parse(t),tr};render();show()});
+</script><script>
+(()=>{const W={zh:["B站当前粉丝","记录于","较开始记录","还没有记录，第一次抓取后显示。","时间","粉丝","变化"],ja:["Bilibiliのフォロワー","記録日時","記録開始から","まだ記録がありません。初回取得後に表示されます。","日時","人数","増減"],en:["Bilibili followers","Recorded","Since tracking began","No records yet. They appear after the first fetch.","Time","Followers","Change"],ko:["Bilibili 팔로워","기록 시각","기록 시작 이후","아직 기록이 없습니다. 첫 수집 후 표시됩니다.","시각","팔로워","증감"]};
+const box=document.createElement("div");document.querySelector('[data-v="info"]').prepend(box);let a=[];
+const e=(t,x)=>{const n=document.createElement(t);if(x!=null)n.textContent=x;return n},sg=v=>(v>0?"+":"")+v,tm=t=>new Date(t*1000).toLocaleString(document.documentElement.lang,{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"});
+function draw(){const w=W[document.documentElement.lang.slice(0,2)]||W.zh;box.textContent="";box.append(e("h2",w[0]));
+if(!a.length){box.append(e("p",w[3]));return}
+const [t,n]=a[a.length-1],big=e("p",n.toLocaleString());big.style.cssText="font-size:2.6rem;margin:0;line-height:1.3";box.append(big,e("p",`${w[2]} ${sg(n-a[0][1])}　${w[1]} ${tm(t)}`));
+const v=a.map(x=>x[1]),lo=Math.min(...v),hi=Math.max(...v),t0=a[0][0],X=x=>8+(a.length>1?(x-t0)/(t-t0):.5)*304,Y=y=>130-(hi>lo?(y-lo)/(hi-lo):.5)*110,NS="http://www.w3.org/2000/svg";
+const g=document.createElementNS(NS,"svg");g.setAttribute("viewBox","0 0 320 142");g.setAttribute("role","img");g.setAttribute("aria-label",w[0]);g.style.width="100%";
+const add=(k,o,x)=>{const m=document.createElementNS(NS,k);for(const i in o)m.setAttribute(i,o[i]);if(x!=null)m.textContent=x;g.append(m)};
+add("polyline",{points:a.map(p=>X(p[0])+","+Y(p[1])).join(" "),fill:"none",stroke:"#e0788a","stroke-width":3,"stroke-linejoin":"round"});add("circle",{cx:X(t),cy:Y(n),r:5,fill:"#e0788a"});
+add("text",{x:0,y:12,fill:"currentColor","font-size":11},hi);add("text",{x:0,y:141,fill:"currentColor","font-size":11},lo);box.append(g);
+const tb=e("table");tb.style.cssText="width:100%;text-align:left";const row=(c,h)=>{const r=e("tr");c.forEach(x=>r.append(e(h?"th":"td",x)));tb.append(r)};row([w[4],w[5],w[6]],1);
+for(let i=a.length-1;i>=Math.max(0,a.length-10);i--)row([tm(a[i][0]),a[i][1],i?sg(a[i][1]-a[i-1][1]):"–"]);box.append(tb)}
+const load=()=>fetch("fans.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{a=j;draw()}).catch(draw);
+new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});load();setInterval(load,600000)})();
+</script>
+</body></html>
