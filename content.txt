@@ -19,7 +19,6 @@ B站
 [footer]
 Copyrights © 2020 - 2026
 热可可Leo 版权所有 保留所有权利
-WarmCocoaLeo all rights reserved.
 
 [history]
 2014.08.11
